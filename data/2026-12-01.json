@@ -1,0 +1,145 @@
+{
+  "date": "2026-12-01",
+  "generated_at": "2026-12-01T01:23:30.700294+00:00",
+  "article_count": 17,
+  "sections": {
+    "product_updates": [
+      {
+        "title": "OpenAI echoes Anthropic’s call to pace AI, minus the details",
+        "content": "A few hours after Anthropic's Dario Amodei proposed laws to pace AI, OpenAI's Sam Altman and Greg Brockman called for limits on superintelligence but offered no government role or enforcement.",
+        "source": "TechCrunch AI",
+        "url": "https://techcrunch.com/2026/11/30/openai-echoes-anthropics-call-to-pace-ai-minus-the-details/",
+        "published": "2026-11-30T21:17:40+00:00"
+      },
+      {
+        "title": "OpenAI’s latest model cracked a historical mystery. That’s a warning for the future.",
+        "content": "OpenAI's latest model found the obscure French nobleman behind an anonymous 1808 sketchbook.",
+        "source": "TechCrunch AI",
+        "url": "https://techcrunch.com/2026/11/30/openais-latest-model-cracked-a-historical-mystery-thats-a-warning-for-the-future/",
+        "published": "2026-11-30T20:09:28+00:00"
+      },
+      {
+        "title": "New AI-driven chemistry discovery points the way to ‘alien science’",
+        "content": "Google and Molecule.one used AI to discover a commercially relevant chemical reaction, showing the potential for automated laboratories to upend everything from drug discovery to materials science.",
+        "source": "TechCrunch AI",
+        "url": "https://techcrunch.com/2026/11/30/new-ai-driven-chemistry-discovery-points-the-way-to-alien-science/",
+        "published": "2026-11-30T17:00:00+00:00"
+      },
+      {
+        "title": "Google backtracks on controversial AI training policy",
+        "content": "The reversal follows criticism from consumer advocates and a law firm's investigation into Google's AI training practices.",
+        "source": "TechCrunch AI",
+        "url": "https://techcrunch.com/2026/11/30/google-backtracks-on-controversial-ai-training-policy/",
+        "published": "2026-11-30T16:44:41+00:00"
+      },
+      {
+        "title": "Nvidia tightens chip controls with new hires and tracking requirements",
+        "content": "\"We look forward to working with Congress and the Administration to combat smuggling and diversion,\" the company said.",
+        "source": "TechCrunch AI",
+        "url": "https://techcrunch.com/2026/11/30/nvidia-tightens-chip-controls-with-new-hires-and-tracking-requirements/",
+        "published": "2026-11-30T16:15:45+00:00"
+      },
+      {
+        "title": "Anthropic delays its next AI model as Amodei calls for laws to slow the frontier",
+        "content": "Anthropic has delayed pretraining its next model six weeks, but critics say the company's lobbying and leaked draft bill tell a different story.",
+        "source": "TechCrunch AI",
+        "url": "https://techcrunch.com/2026/11/30/anthropic-delays-its-next-ai-model-as-amodei-calls-for-laws-to-slow-the-frontier/",
+        "published": "2026-11-30T15:59:45+00:00"
+      },
+      {
+        "title": "Taiwan’s Gigabyte says Nvidia servers reportedly in China were shipped to Malaysia",
+        "content": "Gigabyte says an Nvidia AI servers reportedly found in China were originally shipped to a Malaysian customer.",
+        "source": "TechCrunch AI",
+        "url": "https://techcrunch.com/2026/11/30/taiwans-gigabyte-says-nvidia-server-reportedly-in-china-was-shipped-to-malaysia/",
+        "published": "2026-11-30T15:45:19+00:00"
+      },
+      {
+        "title": "Apple strikes deals with news publishers to make Siri AI more useful",
+        "content": "As other AI companies face lawsuits over their use of news content, Apple is forging partnerships with major media brands and local outlets.",
+        "source": "TechCrunch AI",
+        "url": "https://techcrunch.com/2026/11/30/apple-strikes-deals-with-news-publishers-to-make-siri-ai-more-useful/",
+        "published": "2026-11-30T15:05:53+00:00"
+      },
+      {
+        "title": "This startup uses AI to predict building and bridge collapses from space",
+        "content": "Caelus Space uses AI and satellite images to detect tiny structural shifts.",
+        "source": "TechCrunch AI",
+        "url": "https://techcrunch.com/2026/11/30/this-startup-uses-ai-to-predict-building-and-bridge-collapses-from-space/",
+        "published": "2026-11-30T14:23:06+00:00"
+      },
+      {
+        "title": "Next-gen CPU startup Nuvacore hits $2.2B valuation",
+        "content": "The eight-month-old startup raised a $200 million Series A led by Coatue.",
+        "source": "TechCrunch AI",
+        "url": "https://techcrunch.com/2026/11/30/next-gen-cpu-startup-nuvacore-hits-2-2b-valuation/",
+        "published": "2026-11-30T14:11:43+00:00"
+      }
+    ],
+    "technical_breakthroughs": [
+      {
+        "title": "VMware migration reduces Romanoff Renovations IT costs by 40 percent",
+        "content": "\"We made our accounting folks extremely ecstatic.\"",
+        "source": "Ars Technica AI",
+        "url": "https://arstechnica.com/information-technology/2026/11/vmware-migration-reduces-romanoff-renovations-it-costs-by-40-percent/",
+        "published": "2026-11-30T23:29:26+00:00"
+      },
+      {
+        "title": "Amazon takes another shot at productivity software, this time with AI agents",
+        "content": "AI agents can make edits, leave comments on documents, spreadsheets, presentations.",
+        "source": "Ars Technica AI",
+        "url": "https://arstechnica.com/information-technology/2026/11/amazon-takes-another-shot-at-productivity-software-this-time-with-ai-agents/",
+        "published": "2026-11-30T20:13:36+00:00"
+      },
+      {
+        "title": "AI has helped crack the No. 1 problem in math. What now?",
+        "content": "This story originally appeared in The Algorithm, our weekly newsletter on AI. To get stories like this in your inbox first, sign up here. At a conference in the UK’s Houses of Parliament last week, Timothy Gowers, a mathematician at the University of Cambridge who won the Fields Medal (the most p…",
+        "source": "MIT Technology Review",
+        "url": "https://www.technologyreview.com/2026/11/30/1150179/ai-has-helped-crack-the-no-1-problem-in-math-what-now/",
+        "published": "2026-11-30T18:19:07+00:00"
+      },
+      {
+        "title": "Here’s what you need to know about AI’s potential threat to encryption",
+        "content": "MIT Technology Review Explains: Let our writers untangle the complex, messy world of science and technology to help you understand what’s coming next. You can read more from the series here. A frontier lab is rumored to be sitting on a mathematical breakthrough that makes factoring large numbers …",
+        "source": "MIT Technology Review",
+        "url": "https://www.technologyreview.com/2026/11/30/1150115/explain-ai-potential-threat-encryption/",
+        "published": "2026-11-30T16:40:30+00:00"
+      },
+      {
+        "title": "The Download: AI’s prediction revolution and Starlink’s Iran controversy",
+        "content": "This is today’s edition of The Download, our weekday newsletter that provides a daily dose of what’s going on in the world of technology. AI learns from us. How can we learn from AI? In this excerpt from their new book, The Prediction Revolution: AI and the Future of Science, out December 3, AI r…",
+        "source": "MIT Technology Review",
+        "url": "https://www.technologyreview.com/2026/11/30/1150009/the-download-ai-prediction-revolution-starlink-iran/",
+        "published": "2026-11-30T13:10:00+00:00"
+      },
+      {
+        "title": "Greater Zurich: A frontier lab for physical AI",
+        "content": "Zurich-based startup Enact Intelligence recently closed a $30 million pre-seed round backed by AI pioneer Yann LeCun, Mistral CEO Arthur Mensch, and Hugging Face co-founder Thomas Wolf. Their bet is giving robots a sense of touch. A robot can recognize a drinking glass in a split second, but know…",
+        "source": "MIT Technology Review",
+        "url": "https://www.technologyreview.com/2026/11/30/1148915/greater-zurich-a-frontier-lab-for-physical-ai/",
+        "published": "2026-11-30T13:00:00+00:00"
+      },
+      {
+        "title": "AI learns from us. How can we learn from AI?",
+        "content": "“Is data failing us?” That was the question AI reporter Grace Huckins set out to answer in their award-winning book proposal, which explored how AI was fundamentally changing science. The resulting book, The Prediction Revolution: AI and the Future of Science is coming out on December 3 in the US…",
+        "source": "MIT Technology Review",
+        "url": "https://www.technologyreview.com/2026/11/30/1149877/ai-learns-from-us-how-can-we-learn-from-ai/",
+        "published": "2026-11-30T10:00:00+00:00"
+      }
+    ],
+    "interesting_news": []
+  },
+  "sections_meta": {
+    "product_updates": {
+      "label": "产品更新",
+      "icon": "🚀"
+    },
+    "technical_breakthroughs": {
+      "label": "技术突破",
+      "icon": "🔬"
+    },
+    "interesting_news": {
+      "label": "趣闻速递",
+      "icon": "✨"
+    }
+  }
+}
