@@ -1,0 +1,117 @@
+{
+  "date": "2026-12-03",
+  "generated_at": "2026-12-03T01:23:09.248776+00:00",
+  "article_count": 13,
+  "sections": {
+    "product_updates": [
+      {
+        "title": "Bernie Sanders declares AI a ‘national emergency’ and calls upon Congress to ‘prevent a catastrophe for humanity’",
+        "content": "The senator's warning comes at a time when AI is front of mind on Capitol Hill as Nvidia CEO Jensen Huang testifies before various legislators.",
+        "source": "TechCrunch AI",
+        "url": "https://techcrunch.com/2026/12/02/bernie-sanders-declares-ai-a-national-emergency-and-calls-upon-congress-to-prevent-a-catastrophe-for-humanity/",
+        "published": "2026-12-02T20:46:53+00:00"
+      },
+      {
+        "title": "Perplexity caught an autonomous AI hacker trying to steal tokens",
+        "content": "The cyberattack targeting Perplexity was carried out using an open source harness called Cairn, similar to the widely used Artex hacking tool.",
+        "source": "TechCrunch AI",
+        "url": "https://techcrunch.com/2026/12/02/perplexity-caught-an-autonomous-ai-hacker-trying-to-steal-tokens/",
+        "published": "2026-12-02T19:29:16+00:00"
+      },
+      {
+        "title": "AI software factories still need human help, says Sonar CEO Tariq Shaukat",
+        "content": "\"At least for the foreseeable future, there's a huge role for human beings in making sure the coding agent has the right information and the right context.\"",
+        "source": "TechCrunch AI",
+        "url": "https://techcrunch.com/2026/12/02/ai-software-factories-still-need-human-help-says-sonar-ceo-tariq-shaukat/",
+        "published": "2026-12-02T17:02:00+00:00"
+      },
+      {
+        "title": "Nvidia CEO Jensen Huang’s hearing in a word: Yikes",
+        "content": "In his 12-hour closed-door testimony, Huang admitted to chip diversion to China. He also testified that JD Vance had pressured Nvidia's board to reinstate him.",
+        "source": "TechCrunch AI",
+        "url": "https://techcrunch.com/2026/12/02/nvidia-ceo-jensen-huangs-hearing-in-a-word-yikes/",
+        "published": "2026-12-02T16:55:23+00:00"
+      },
+      {
+        "title": "Instagram cracks down on undisclosed realistic AI-generated content",
+        "content": "AI-generated content that could be mistaken for an authentic photo needs to have an AI disclosure, the company says.",
+        "source": "TechCrunch AI",
+        "url": "https://techcrunch.com/2026/12/02/instagram-cracks-down-on-undisclosed-realistic-ai-generated-content/",
+        "published": "2026-12-02T16:00:00+00:00"
+      },
+      {
+        "title": "OpenAI rolls out Dots agent to ChatGPT Plus",
+        "content": "OpenAI is also updating ChatGPT mobile app's design with a tab for dots.",
+        "source": "TechCrunch AI",
+        "url": "https://techcrunch.com/2026/12/02/openai-rolls-out-dots-agent-to-chatgpt-plus/",
+        "published": "2026-12-02T14:35:00+00:00"
+      },
+      {
+        "title": "AWS is making Anthropic Claude available on-premises for the first time",
+        "content": "By becoming an option in AWS's fully managed AI Factories infrastructure, Anthropic is putting Claude into its customers' data centers for the first time.",
+        "source": "TechCrunch AI",
+        "url": "https://techcrunch.com/2026/12/02/aws-is-making-anthropic-claude-available-on-premises-for-the-first-time/",
+        "published": "2026-12-02T14:00:00+00:00"
+      },
+      {
+        "title": "Ambani’s Jio takes aim at the US enterprise AI market in $480M venture with Accenture",
+        "content": "The venture will use Reliance's businesses to develop and test AI products and tap Accenture's global customer base to sell them.",
+        "source": "TechCrunch AI",
+        "url": "https://techcrunch.com/2026/12/02/ambanis-jio-takes-aim-at-the-u-s-enterprise-ai-market-in-480m-venture-with-accenture/",
+        "published": "2026-12-02T13:01:50+00:00"
+      },
+      {
+        "title": "Motional goes driverless in Las Vegas",
+        "content": "Motional, the autonomous vehicle company majority-owned by Hyundai Motor Group, has launched a fully driverless robotaxi service in Las Vegas through Uber.",
+        "source": "TechCrunch AI",
+        "url": "https://techcrunch.com/2026/12/02/uber-speeds-up-robotaxi-push-as-motional-goes-driverless-in-las-vegas/",
+        "published": "2026-12-02T13:00:00+00:00"
+      },
+      {
+        "title": "Sequoia, Index, and Bessemer back Ora’s $75M bet to make the web ready for AI agents",
+        "content": "Ora, valued at $435M just six months after its founding, is working with Google, Anthropic, and OpenAI on AI agent research.",
+        "source": "TechCrunch AI",
+        "url": "https://techcrunch.com/2026/12/02/sequoia-index-and-bessemer-back-oras-75m-bet-to-make-the-web-ready-for-ai-agents/",
+        "published": "2026-12-02T13:00:00+00:00"
+      }
+    ],
+    "technical_breakthroughs": [
+      {
+        "title": "How renewables can work together for cheaper power",
+        "content": "A partnership can be a beautiful thing, especially when each member’s strengths complement the other’s. I’m thinking peanut butter and jelly, Thelma and Louise, and—of course—wind and solar power. Famously, the sun doesn’t always shine and the wind doesn’t always blow, so these key renewable reso…",
+        "source": "MIT Technology Review",
+        "url": "https://www.technologyreview.com/2026/12/02/1150434/wind-and-solar-combo/",
+        "published": "2026-12-02T17:01:00+00:00"
+      },
+      {
+        "title": "The Download: Nvidia’s chip smuggling admission and the noise hurting animals",
+        "content": "This is today’s edition of The Download, our weekday newsletter that provides a daily dose of what’s going on in the world of technology. Jensen Huang has admitted Nvidia chips were smuggled into China After repeatedly dismissing claims that Nvidia’s chips were being diverted to China, Jensen Hua…",
+        "source": "MIT Technology Review",
+        "url": "https://www.technologyreview.com/2026/12/02/1150424/the-download-nvidia-chip-smuggling-noise-pollution/",
+        "published": "2026-12-02T13:10:00+00:00"
+      },
+      {
+        "title": "Roundtables: What’s Working, What’s Changing, What’s Next in 2027",
+        "content": "Thursday, December 10, 2026 As 2026 comes to a close, what were the biggest storylines that unfolded across AI and climate tech? And what’s coming in 2027? Join MIT Technology Review executive editor Niall Firth in conversation with senior climate reporter Casey Crownhart and AI reporter Grace Hu…",
+        "source": "MIT Technology Review",
+        "url": "https://www.technologyreview.com/2026/12/02/1150376/roundtables-whats-working-whats-changing-whats-next-in-2027/",
+        "published": "2026-12-02T10:00:00+00:00"
+      }
+    ],
+    "interesting_news": []
+  },
+  "sections_meta": {
+    "product_updates": {
+      "label": "产品更新",
+      "icon": "🚀"
+    },
+    "technical_breakthroughs": {
+      "label": "技术突破",
+      "icon": "🔬"
+    },
+    "interesting_news": {
+      "label": "趣闻速递",
+      "icon": "✨"
+    }
+  }
+}
