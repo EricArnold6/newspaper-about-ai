@@ -1,0 +1,124 @@
+{
+  "date": "2026-12-04",
+  "generated_at": "2026-12-04T01:30:13.356651+00:00",
+  "article_count": 14,
+  "sections": {
+    "product_updates": [
+      {
+        "title": "Vibe-coding startups look to advertising for growth, but spam risks loom",
+        "content": "Google-backed Emergent and Silicon Valley startup Replit are integrating Google Ads into their AI coding platforms to help users attract customers.",
+        "source": "TechCrunch AI",
+        "url": "https://techcrunch.com/2026/12/03/vibe-coding-startups-look-to-advertising-for-growth-but-spam-risks-loom/",
+        "published": "2026-12-03T22:22:38+00:00"
+      },
+      {
+        "title": "The most important indicator in AI hasn’t turned red yet",
+        "content": "Closely watched GPU rental prices are holding steady as the compute market assesses the state of Nvidia.",
+        "source": "TechCrunch AI",
+        "url": "https://techcrunch.com/2026/12/03/the-most-important-indicator-in-ai-hasnt-turned-red-yet/",
+        "published": "2026-12-03T19:59:55+00:00"
+      },
+      {
+        "title": "Nvidia CEO Jensen Huang blamed supply chain ‘leakages’ for chip smuggling",
+        "content": "Nvidia CEO Jensen Huang testified in a Senate hearing Thursday that it couldn't reliably track its chips if its customers sold them.",
+        "source": "TechCrunch AI",
+        "url": "https://techcrunch.com/2026/12/03/nvidia-ceo-jensen-huang-blamed-supply-chain-leakages-for-chip-smuggling/",
+        "published": "2026-12-03T19:52:11+00:00"
+      },
+      {
+        "title": "‘The board did not ask me to leave,’ Jensen Huang says",
+        "content": "Nvidia CEO Jensen Huang testified that he resigned from Nvidia because he broke the company's code of conduct when he had an affair with a senior employee.",
+        "source": "TechCrunch AI",
+        "url": "https://techcrunch.com/2026/12/03/the-board-did-not-ask-me-to-leave-jensen-huang-says/",
+        "published": "2026-12-03T17:36:34+00:00"
+      },
+      {
+        "title": "Huang explains why Nvidia banned Megaspeed in June 2025",
+        "content": "Nvidia stopped supplying Malaysian data center operator Megaspeed with AI chips in June 2025 after the company resisted efforts to inspect its equipment amid concerns about chip smuggling to China, Nvidia CEO Jensen Huang told lawmakers.",
+        "source": "TechCrunch AI",
+        "url": "https://techcrunch.com/2026/12/03/huang-explains-why-nvidia-banned-megaspeed-in-june-2025/",
+        "published": "2026-12-03T16:40:08+00:00"
+      },
+      {
+        "title": "Aikido quadruples its valuation to $4B, becoming Europe’s most valuable cybersecurity startup",
+        "content": "Aikido's revenue has grown 400% in 10 months to about $100 million.",
+        "source": "TechCrunch AI",
+        "url": "https://techcrunch.com/2026/12/03/aikido-quadruples-its-valuation-to-4b-becoming-europes-most-valuable-cybersecurity-startup/",
+        "published": "2026-12-03T16:27:49+00:00"
+      },
+      {
+        "title": "Warren tears into Nvidia’s Huang over China chip sales and Trump ties",
+        "content": "Sen. Elizabeth Warren (D-MA) slammed Nvidia CEO Jensen Huang over China chip sales, alleged deception, and ties to the Trump administration, framing the controversy as a national security and political corruption scandal.",
+        "source": "TechCrunch AI",
+        "url": "https://techcrunch.com/2026/12/03/warren-tears-into-nvidias-huang-over-china-chip-sales-and-trump-ties/",
+        "published": "2026-12-03T15:48:02+00:00"
+      },
+      {
+        "title": "Dew’s new web browser is an Arc alternative with AI agents",
+        "content": "Dew's new browser, an Arc alternative with AI agents, is available only on Mac with support for Linux and Windows planned.",
+        "source": "TechCrunch AI",
+        "url": "https://techcrunch.com/2026/12/03/dews-new-web-browser-is-an-arc-alternative-featuring-ai-agents/",
+        "published": "2026-12-03T15:17:42+00:00"
+      },
+      {
+        "title": "Amid reorganization, Automattic buys an AI design tool for WordPress",
+        "content": "Miles is a design tool made by Andy Peatling, whose previous startup BuddyPress was also acquired by Automattic.",
+        "source": "TechCrunch AI",
+        "url": "https://techcrunch.com/2026/12/03/amid-reorganization-automattic-buys-an-ai-design-tool-for-wordpress/",
+        "published": "2026-12-03T14:20:33+00:00"
+      },
+      {
+        "title": "OpenAI reverses Cursor cutoff after new deal with SpaceX",
+        "content": "Despite the long and rocky history of the leaders of these two companies, OpenAI has decided not to ditch Cursor after all.",
+        "source": "TechCrunch AI",
+        "url": "https://techcrunch.com/2026/12/02/openai-reverses-cursor-cutoff-after-new-deal-with-spacex/",
+        "published": "2026-12-03T02:10:36+00:00"
+      }
+    ],
+    "technical_breakthroughs": [
+      {
+        "title": "NSA advises immediate transition to quantum-safe crypto. What you should know.",
+        "content": "Something is definitely afoot, but the NSA's vagueness makes it hard to know what.",
+        "source": "Ars Technica AI",
+        "url": "https://arstechnica.com/security/2026/12/nsa-advises-immediate-transition-to-quantum-safe-crypto-what-you-should-know/",
+        "published": "2026-12-03T19:28:02+00:00"
+      },
+      {
+        "title": "Rethinking governance for AI at scale",
+        "content": "The golden rule of good design is: The most sophisticated solutions are almost invisible. A well-designed transit system gets riders where they need to go without asking them to decipher cryptic signage. A thoughtfully designed machine displays operational controls where users intuitively expect …",
+        "source": "MIT Technology Review",
+        "url": "https://www.technologyreview.com/2026/12/03/1148873/rethinking-governance-for-ai-at-scale/",
+        "published": "2026-12-03T14:00:00+00:00"
+      },
+      {
+        "title": "Building for two complementary modes of AI work",
+        "content": "To decide how much authority to grant an AI system, first ask whether having a human in the loop would actually improve the outcome. With Gartner predicting that AI will resolve 80% of common customer service issues by 2029, more companies are weighing where to draw the line between AI assistance…",
+        "source": "MIT Technology Review",
+        "url": "https://www.technologyreview.com/2026/12/03/1148908/building-for-two-complementary-modes-of-ai-work/",
+        "published": "2026-12-03T14:00:00+00:00"
+      },
+      {
+        "title": "The Download: A renewables power couple and encryption alarm bells",
+        "content": "This is today’s edition of The Download, our weekday newsletter that provides a daily dose of what’s going on in the world of technology. How renewables can work together for cheaper power —Casey Crownhart A partnership can be a beautiful thing, especially when each member’s strengths complement …",
+        "source": "MIT Technology Review",
+        "url": "https://www.technologyreview.com/2026/12/03/1150629/the-download-wind-solar-renewables-ai-encryption-fears/",
+        "published": "2026-12-03T13:10:00+00:00"
+      }
+    ],
+    "interesting_news": []
+  },
+  "sections_meta": {
+    "product_updates": {
+      "label": "产品更新",
+      "icon": "🚀"
+    },
+    "technical_breakthroughs": {
+      "label": "技术突破",
+      "icon": "🔬"
+    },
+    "interesting_news": {
+      "label": "趣闻速递",
+      "icon": "✨"
+    }
+  }
+}
