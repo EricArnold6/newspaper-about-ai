@@ -1,0 +1,89 @@
+{
+  "date": "2026-12-05",
+  "generated_at": "2026-12-05T01:09:14.680903+00:00",
+  "article_count": 9,
+  "sections": {
+    "product_updates": [
+      {
+        "title": "TSMC adds $100B to Arizona factory because everyone is thirsty for chips",
+        "content": "You want chips? TSMC is going to pour another $100 billion into its new Arizona chip factory.",
+        "source": "TechCrunch AI",
+        "url": "https://techcrunch.com/2026/12/04/tsmc-adds-100b-to-arizona-factory-because-everyone-is-thirsty-for-chips/",
+        "published": "2026-12-04T22:07:35+00:00"
+      },
+      {
+        "title": "OpenAI is restricting its independent evaluators, Apollo Research exec says",
+        "content": "OpenAI's pilot for hosting independent evaluators in its lab is already running into complaints.",
+        "source": "TechCrunch AI",
+        "url": "https://techcrunch.com/2026/12/04/openai-is-restricting-its-independent-evaluators-apollo-research-exec-says/",
+        "published": "2026-12-04T21:02:42+00:00"
+      },
+      {
+        "title": "Jensen Huang’s testimony has made Nvidia’s mess a lot bigger",
+        "content": "Jensen Huang went to Capitol Hill to shut down a chip-smuggling story and it had the opposite effect.",
+        "source": "TechCrunch AI",
+        "url": "https://techcrunch.com/2026/12/04/jensen-huangs-testimony-has-made-nvidias-mess-a-lot-bigger/",
+        "published": "2026-12-04T18:52:15+00:00"
+      },
+      {
+        "title": "The biggest obstacle to runaway AI is paying for compute",
+        "content": "A surprisingly mundane obstacle may be keeping AI agents from spreading unchecked: finding and paying for the computing power they need to survive.",
+        "source": "TechCrunch AI",
+        "url": "https://techcrunch.com/2026/12/04/the-biggest-obstacle-to-runaway-ai-is-paying-for-compute/",
+        "published": "2026-12-04T13:00:00+00:00"
+      },
+      {
+        "title": "Nvidia CEO Jensen Huang’s credibility takes a beating in the Senate",
+        "content": "Senators from both parties challenged Nvidia CEO Jensen Huang’s credibility, pressing him on chip smuggling to China, his relationship with Trump, and his affair with a former Megaspeed executive.",
+        "source": "TechCrunch AI",
+        "url": "https://techcrunch.com/2026/12/03/nvidia-ceo-jensen-huangs-credibility-takes-a-beating-in-the-senate/",
+        "published": "2026-12-04T00:35:52+00:00"
+      },
+      {
+        "title": "Jensen Huang lied to Congress and should be prosecuted, Warren says",
+        "content": "The Senate Banking Committee's top Democrat said she would talk with colleagues about referring Huang to the Justice Department for possible criminal prosecution.",
+        "source": "TechCrunch AI",
+        "url": "https://techcrunch.com/2026/12/03/jensen-huang-lied-to-congress-and-should-be-prosecuted-warren-says/",
+        "published": "2026-12-04T00:14:12+00:00"
+      }
+    ],
+    "technical_breakthroughs": [
+      {
+        "title": "The Download: Air-breathing satellites and AI’s drug industry takeover",
+        "content": "This is today’s edition of The Download, our weekday newsletter that provides a daily dose of what’s going on in the world of technology. Air-breathing engines are in a race for the lowest Earth orbits An international race is on for dominion over very low Earth orbit, the region of space closest…",
+        "source": "MIT Technology Review",
+        "url": "https://www.technologyreview.com/2026/12/04/1150892/the-download-air-breathing-satellites-ai-drug-industry/",
+        "published": "2026-12-04T13:10:00+00:00"
+      },
+      {
+        "title": "Here’s how AI is hijacking the drug industry from the inside",
+        "content": "In the film Captain Phillips with Tom Hanks, a hungry-looking pirate boards a cargo ship and delivers the memorable, and menacing, line: “I am the captain now.” Lately, Anthropic, the frontier AI lab that went public in history’s largest stock offering, seems to be making a similar statement to t…",
+        "source": "MIT Technology Review",
+        "url": "https://www.technologyreview.com/2026/12/04/1150713/heres-how-ai-is-hijacking-the-drug-industry-from-the-inside/",
+        "published": "2026-12-04T10:00:00+00:00"
+      },
+      {
+        "title": "Air-breathing engines are in a race for the lowest Earth orbits",
+        "content": "An international race is on for dominion over very low Earth orbit, the region of space closest to our planet’s atmosphere. Multiple teams are working on technology that will allow satellites to remain in this orbit for an extended period, using a novel propulsion system that can scoop up Earth’s…",
+        "source": "MIT Technology Review",
+        "url": "https://www.technologyreview.com/2026/12/04/1150807/air-breathing-electric-propulsion-race-for-very-low-earth-orbit/",
+        "published": "2026-12-04T10:00:00+00:00"
+      }
+    ],
+    "interesting_news": []
+  },
+  "sections_meta": {
+    "product_updates": {
+      "label": "产品更新",
+      "icon": "🚀"
+    },
+    "technical_breakthroughs": {
+      "label": "技术突破",
+      "icon": "🔬"
+    },
+    "interesting_news": {
+      "label": "趣闻速递",
+      "icon": "✨"
+    }
+  }
+}
