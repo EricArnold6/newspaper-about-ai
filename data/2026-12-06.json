@@ -1,0 +1,60 @@
+{
+  "date": "2026-12-06",
+  "generated_at": "2026-12-06T01:08:44.895227+00:00",
+  "article_count": 5,
+  "sections": {
+    "product_updates": [
+      {
+        "title": "OpenAI and Anthropic say newfound cryptography vulnerabilities ‘aren’t an immediate threat’",
+        "content": "OpenAI and Anthropic released a joint statement discussing recent research that apparently set off alarms at federal security agencies.",
+        "source": "TechCrunch AI",
+        "url": "https://techcrunch.com/2026/12/05/openai-and-anthropic-say-newfound-cryptography-vulnerabilities-arent-an-immediate-threat/",
+        "published": "2026-12-05T20:22:40+00:00"
+      },
+      {
+        "title": "YouTube says it’s cutting off ‘fully AI’ tracks from subscription payouts",
+        "content": "YouTube stopped short of removing or fully demonetizing AI-generated music.",
+        "source": "TechCrunch AI",
+        "url": "https://techcrunch.com/2026/12/05/youtube-says-its-cutting-off-fully-ai-tracks-from-subscription-payouts/",
+        "published": "2026-12-05T18:51:03+00:00"
+      },
+      {
+        "title": "Jensen Huang does not recall",
+        "content": "Nvidia CEO Jensen Huang said, “I do not recall” 138 times and “I don’t know” 122 times during his closed door congressional testimony.",
+        "source": "TechCrunch AI",
+        "url": "https://techcrunch.com/2026/12/05/jensen-huang-does-not-recall/",
+        "published": "2026-12-05T16:45:11+00:00"
+      },
+      {
+        "title": "In new SEC filing, Nvidia faults its own bosses as Huang probe continues",
+        "content": "Explaining why its quarterly report is late, the company pointed to a problem with the \"tone at the top.\"",
+        "source": "TechCrunch AI",
+        "url": "https://techcrunch.com/2026/12/04/in-new-sec-filing-nvidia-faults-its-own-bosses-as-huang-probe-continues/",
+        "published": "2026-12-05T01:29:08+00:00"
+      },
+      {
+        "title": "OpenAI’s annualized revenue reportedly hovers at $50B",
+        "content": "Revenue was reportedly stagnant for the quarter, but the company also had a billing issue with its two new frontier models, it said, and ad revenue may be improving.",
+        "source": "TechCrunch AI",
+        "url": "https://techcrunch.com/2026/12/04/openais-annualized-revenue-reportedly-hovers-at-50b/",
+        "published": "2026-12-05T00:14:47+00:00"
+      }
+    ],
+    "technical_breakthroughs": [],
+    "interesting_news": []
+  },
+  "sections_meta": {
+    "product_updates": {
+      "label": "产品更新",
+      "icon": "🚀"
+    },
+    "technical_breakthroughs": {
+      "label": "技术突破",
+      "icon": "🔬"
+    },
+    "interesting_news": {
+      "label": "趣闻速递",
+      "icon": "✨"
+    }
+  }
+}
