@@ -1,0 +1,124 @@
+{
+  "date": "2026-12-10",
+  "generated_at": "2026-12-10T01:15:40.650226+00:00",
+  "article_count": 14,
+  "sections": {
+    "product_updates": [
+      {
+        "title": "Former product chief at X launches trust infrastructure startup called Foil",
+        "content": "A new startup seeks to help companies tell the difference between good bots and bad bots, as agents increasingly become integrated into the flow of digital life.",
+        "source": "TechCrunch AI",
+        "url": "https://techcrunch.com/2026/12/09/former-product-chief-at-x-launches-trust-infrastructure-startup-called-foil/",
+        "published": "2026-12-09T22:26:39+00:00"
+      },
+      {
+        "title": "AI drug discovery startup Valkai hits $1.5B valuation after checks from Sequoia, Index, a16z",
+        "content": "Valkai, a startup run by 29-year-old Vignesh Rajendran, announced a Series B round of funding on Wednesday that values the nearly two-year-old company at $1.5 billion.",
+        "source": "TechCrunch AI",
+        "url": "https://techcrunch.com/2026/12/09/ai-drug-discovery-startup-valkai-hits-1-5b-valuation-after-checks-from-sequoia-index-a16z/",
+        "published": "2026-12-09T22:19:32+00:00"
+      },
+      {
+        "title": "Nvidia has reduced CEO Jensen Huang’s salary to $1",
+        "content": "In an 8-K notice filed after the closing bell on Wednesday, the company announced that CEO Jensen Huang's salary would be reduced to $1 through the end of the fiscal year.",
+        "source": "TechCrunch AI",
+        "url": "https://techcrunch.com/2026/12/09/nvidia-has-reduced-jensen-huangs-salary-to-1/",
+        "published": "2026-12-09T21:48:56+00:00"
+      },
+      {
+        "title": "World Mechanics launches with $30 million to peer inside the AI that powers robots",
+        "content": "A neolab says it will go deep inside neural networks to understand how generative AI understands the physical world.",
+        "source": "TechCrunch AI",
+        "url": "https://techcrunch.com/2026/12/09/world-mechanics-launches-with-30-million-to-peer-inside-the-ai-that-powers-robots/",
+        "published": "2026-12-09T21:17:22+00:00"
+      },
+      {
+        "title": "Senator Hawley introduces a data center moratorium bill, the first from a Republican",
+        "content": "Republican lawmakers may face more constituent pressure after the midterm elections proved how unpopular data centers are among voters.",
+        "source": "TechCrunch AI",
+        "url": "https://techcrunch.com/2026/12/09/senator-hawley-introduces-a-data-center-moratorium-bill-the-first-from-a-republican/",
+        "published": "2026-12-09T20:53:13+00:00"
+      },
+      {
+        "title": "AI’s Jevons paradox may be losing steam",
+        "content": "New research from Citadel Securities and corporate spending platform Ramp suggests AI's Jevons paradox, which has justified the AI infrastructure spending boom, is starting to show cracks.",
+        "source": "TechCrunch AI",
+        "url": "https://techcrunch.com/2026/12/09/ais-jevons-paradox-may-be-losing-steam/",
+        "published": "2026-12-09T20:04:30+00:00"
+      },
+      {
+        "title": "Claude’s new explore page will let you find artifacts created by your colleagues",
+        "content": "Anthropic is also releasing a curated page of public artifacts.",
+        "source": "TechCrunch AI",
+        "url": "https://techcrunch.com/2026/12/09/claudes-new-explore-page-will-let-you-find-artifacts-created-by-your-colleagues/",
+        "published": "2026-12-09T19:00:00+00:00"
+      },
+      {
+        "title": "As Google launches its AI agent ‘minis,’ Meta’s Muse comes to Messenger",
+        "content": "The expansion will put Muse in front of more people in a format that already feels familiar to them — a messaging app — rather than requiring them to download a separate application just to run the AI assistant.",
+        "source": "TechCrunch AI",
+        "url": "https://techcrunch.com/2026/12/09/as-google-launches-its-ai-agent-minis-metas-muse-comes-to-messenger/",
+        "published": "2026-12-09T17:50:19+00:00"
+      },
+      {
+        "title": "ChatGPT is once again Apple’s most downloaded free iPhone app in the US",
+        "content": "ChatGPT was followed by Google Gemini, TikTok, WhatsApp, Google, Threads, YouTube, Instagram, Gmail, and CapCut.",
+        "source": "TechCrunch AI",
+        "url": "https://techcrunch.com/2026/12/09/chatgpt-is-once-again-apples-most-downloaded-free-iphone-app-in-the-us/",
+        "published": "2026-12-09T17:47:47+00:00"
+      },
+      {
+        "title": "Founder who sold Fig to Amazon raises $41M to bring vibe coding to businesses",
+        "content": "Hercules, backed by General Catalyst and a16z, aims to help businesses replace off-the-shelf software with AI-generated custom applications.",
+        "source": "TechCrunch AI",
+        "url": "https://techcrunch.com/2026/12/09/founder-who-sold-fig-to-amazon-raises-41m-to-bring-vibe-coding-to-businesses/",
+        "published": "2026-12-09T17:00:00+00:00"
+      }
+    ],
+    "technical_breakthroughs": [
+      {
+        "title": "Backblaze customer found a tracking pixel that sent user file names to LinkedIn",
+        "content": "Backblaze accidentally added a Facebook pixel to some website pages in 2021, too.",
+        "source": "Ars Technica AI",
+        "url": "https://arstechnica.com/information-technology/2026/12/backblaze-customer-found-a-tracking-pixel-that-sent-user-file-names-to-linkedin/",
+        "published": "2026-12-09T19:24:38+00:00"
+      },
+      {
+        "title": "A landmark report forecast AI doom by 2030. We checked if it’s on track",
+        "content": "In April 2025, a nonprofit research group called the AI Futures Project released an influential report called “AI 2027,” which attempted to predict, in extreme detail, exactly how AI might develop over the following months and years. Its lead author Daniel Kokotajlo was a former OpenAI researcher…",
+        "source": "MIT Technology Review",
+        "url": "https://www.technologyreview.com/2026/12/09/1151901/ai-2027-report-checked-if-on-track/",
+        "published": "2026-12-09T14:54:05+00:00"
+      },
+      {
+        "title": "Fraud prevention as a catalyst for growth",
+        "content": "At financing platform Fundwell, the organization wanted to go beyond lending to build a full suite of digital and financial tools that could help businesses manage money more efficiently. It was struggling to scale, however. New applicants had to go through a cumbersome process of uploading docum…",
+        "source": "MIT Technology Review",
+        "url": "https://www.technologyreview.com/2026/12/09/1148896/fraud-prevention-as-a-catalyst-for-growth/",
+        "published": "2026-12-09T14:22:13+00:00"
+      },
+      {
+        "title": "The Download: AI maps the world, and reverse game theory",
+        "content": "This is today’s edition of The Download, our weekday newsletter that provides a daily dose of what’s going on in the world of technology. The creator of Pokémon Go has built an AI model that mirrors the real world Niantic Spatial has unveiled Vega, an AI model that can turn photos and sensor data…",
+        "source": "MIT Technology Review",
+        "url": "https://www.technologyreview.com/2026/12/09/1151930/the-download-pokemon-go-ai-map-reverse-game-theory/",
+        "published": "2026-12-09T13:10:00+00:00"
+      }
+    ],
+    "interesting_news": []
+  },
+  "sections_meta": {
+    "product_updates": {
+      "label": "产品更新",
+      "icon": "🚀"
+    },
+    "technical_breakthroughs": {
+      "label": "技术突破",
+      "icon": "🔬"
+    },
+    "interesting_news": {
+      "label": "趣闻速递",
+      "icon": "✨"
+    }
+  }
+}
