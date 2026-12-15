@@ -1,0 +1,89 @@
+{
+  "date": "2026-12-15",
+  "generated_at": "2026-12-15T01:14:51.216653+00:00",
+  "article_count": 9,
+  "sections": {
+    "product_updates": [
+      {
+        "title": "Perplexity raises at $35B valuation with participation from Nvidia",
+        "content": "Perplexity's pivot to enterprise AI is working.",
+        "source": "TechCrunch AI",
+        "url": "https://techcrunch.com/2026/12/14/perplexity-raises-at-35-billion-valuation-with-participation-from-nvidia/",
+        "published": "2026-12-14T20:41:52+00:00"
+      },
+      {
+        "title": "OpenAI’s Skydive offers high-speed voice-controlled computer use",
+        "content": "Skydive allows you to control your computer by speaking to OpenAI's models directly.",
+        "source": "TechCrunch AI",
+        "url": "https://techcrunch.com/2026/12/14/openais-skydive-offers-high-speed-voice-controlled-computer-use/",
+        "published": "2026-12-14T19:38:11+00:00"
+      },
+      {
+        "title": "Apple says Siri Recap and Live Rewind won’t ship with its latest software update",
+        "content": "Apple says it’s continuing to refine its Audio Intelligence features while rolling out new Siri AI tools across its apps and devices.",
+        "source": "TechCrunch AI",
+        "url": "https://techcrunch.com/2026/12/14/apple-says-siri-recap-and-live-rewind-wont-ship-with-its-latest-software-update/",
+        "published": "2026-12-14T19:32:28+00:00"
+      },
+      {
+        "title": "Kara raises $8.2M to cool AI chips with lab-grown diamonds",
+        "content": "Cooling AI chips has become one of the industry’s most stubborn and expensive bottlenecks.",
+        "source": "TechCrunch AI",
+        "url": "https://techcrunch.com/2026/12/14/kara-raises-8-2m-to-cool-ai-chips-with-lab-grown-diamonds/",
+        "published": "2026-12-14T17:00:00+00:00"
+      },
+      {
+        "title": "Google’s new Gemini agent takes on Muse and Instinct",
+        "content": "Google is making the new Gemini agent available to users in the U.S., Canada, Australia, and South Korea.",
+        "source": "TechCrunch AI",
+        "url": "https://techcrunch.com/2026/12/14/googles-new-gemini-agent-takes-on-muse-and-instinct/",
+        "published": "2026-12-14T17:00:00+00:00"
+      }
+    ],
+    "technical_breakthroughs": [
+      {
+        "title": "One of the most critical Windows vulnerabilities ever keeps getting hammered",
+        "content": "The NemesIIS fallout is still very much in play.",
+        "source": "Ars Technica AI",
+        "url": "https://arstechnica.com/security/2026/12/one-of-the-most-critical-windows-vulnerabilities-ever-keeps-getting-hammered/",
+        "published": "2026-12-14T21:38:06+00:00"
+      },
+      {
+        "title": "The AI clone economy",
+        "content": "This story originally appeared in The Algorithm, our weekly newsletter on AI. To get stories like this in your inbox first, sign up here. In October, I had a lovely yet unsettling phone call with Brian Michel, a semi-retired nephrologist (that is, a doctor who works on kidneys), from his home in …",
+        "source": "MIT Technology Review",
+        "url": "https://www.technologyreview.com/2026/12/14/1152838/the-ai-clone-economy/",
+        "published": "2026-12-14T18:07:49+00:00"
+      },
+      {
+        "title": "The Download: AI clones of doctors and not-quite-breakthroughs",
+        "content": "This is today’s edition of The Download, our weekday newsletter that provides a daily dose of what’s going on in the world of technology. Doctors are getting paid $500 an hour to create AI clones of themselves Drug companies pay doctors billions of dollars each year for market research. But a wav…",
+        "source": "MIT Technology Review",
+        "url": "https://www.technologyreview.com/2026/12/14/1152778/the-download-the-download-ai-doctor-clones-not-quite-breakthroughs/",
+        "published": "2026-12-14T13:10:00+00:00"
+      },
+      {
+        "title": "Doctors are getting paid $500 an hour to create AI clones of themselves",
+        "content": "Drug companies pay billions of dollars to doctors each year for market research, trying to understand why they prescribe the way they do, but a wave of startups is betting that they’ll try a cheaper and faster approach: paying to interview AI clones of those doctors instead of the real thing. The…",
+        "source": "MIT Technology Review",
+        "url": "https://www.technologyreview.com/2026/12/14/1152751/doctors-are-getting-paid-500-an-hour-to-create-ai-clones-of-themselves/",
+        "published": "2026-12-14T10:00:00+00:00"
+      }
+    ],
+    "interesting_news": []
+  },
+  "sections_meta": {
+    "product_updates": {
+      "label": "产品更新",
+      "icon": "🚀"
+    },
+    "technical_breakthroughs": {
+      "label": "技术突破",
+      "icon": "🔬"
+    },
+    "interesting_news": {
+      "label": "趣闻速递",
+      "icon": "✨"
+    }
+  }
+}
