@@ -1,0 +1,117 @@
+{
+  "date": "2026-12-22",
+  "generated_at": "2026-12-22T01:10:12.739957+00:00",
+  "article_count": 13,
+  "sections": {
+    "product_updates": [
+      {
+        "title": "Microsoft CEO blasts AI labs for creating a cybersecurity crisis —then cashing in on it",
+        "content": "In an essay on his personal blog on Sunday, Satya Nadella admonished the AI labs, not just for creating this situation, but for cashing in on the crises of their own making.",
+        "source": "TechCrunch AI",
+        "url": "https://techcrunch.com/2026/12/21/microsoft-ceo-blasts-ai-labs-for-creating-a-cybersecurity-crises-then-cashing-in-on-it/",
+        "published": "2026-12-21T21:55:48+00:00"
+      },
+      {
+        "title": "OpenAI is loosening restrictions on its models for cybersecurity pros",
+        "content": "Facing enterprise complaints, OpenAI released a new cybersecurity model designed to help defenders patch their systems more quickly.",
+        "source": "TechCrunch AI",
+        "url": "https://techcrunch.com/2026/12/21/openai-is-loosening-restrictions-on-its-models-for-cybersecurity-pros/",
+        "published": "2026-12-21T21:35:40+00:00"
+      },
+      {
+        "title": "Google blames ‘editorial lapse’ for deleted blog post on AI search and traffic declines",
+        "content": "The company says the since-deleted Google Cloud post was framed too broadly and didn't reflect its Search team's official guidance.",
+        "source": "TechCrunch AI",
+        "url": "https://techcrunch.com/2026/12/21/google-blames-editorial-lapse-for-deleted-blog-post-on-ai-search-and-traffic-declines/",
+        "published": "2026-12-21T20:14:47+00:00"
+      },
+      {
+        "title": "Anthropic releases new Sonnet and Opus models with enhanced 3D skills",
+        "content": "Pricing will remain the same for both models.",
+        "source": "TechCrunch AI",
+        "url": "https://techcrunch.com/2026/12/21/anthropic-releases-new-sonnet-and-opus-models-with-enhanced-3d-skills/",
+        "published": "2026-12-21T19:30:00+00:00"
+      },
+      {
+        "title": "Another AI employee leaves Google over frontier pacing concerns",
+        "content": "Google DeepMind interpretability researcher Neel Nanda resigned over concerns about AI’s rapid advancement, calling for government intervention to slow frontier AI development as existing safety mechanisms risk becoming obsolete.",
+        "source": "TechCrunch AI",
+        "url": "https://techcrunch.com/2026/12/21/another-ai-employee-leaves-google-over-frontier-pacing-concerns/",
+        "published": "2026-12-21T18:13:37+00:00"
+      },
+      {
+        "title": "OpenAI wants partners for GPT-Ada, a powerful unreleased AI model",
+        "content": "OpenAI is soliciting collaborators to put a powerful unreleased model, GPT-Ada, to the test.",
+        "source": "TechCrunch AI",
+        "url": "https://techcrunch.com/2026/12/21/openai-wants-partners-for-gpt-ada-a-powerful-unreleased-ai-model/",
+        "published": "2026-12-21T18:05:35+00:00"
+      },
+      {
+        "title": "Proton takes on Google Translate with a privacy-focused translation service",
+        "content": "The AI-powered service translates text, images, and documents across 75 languages without retaining users' content or using it to train AI models.",
+        "source": "TechCrunch AI",
+        "url": "https://techcrunch.com/2026/12/21/proton-takes-on-google-translate-with-a-privacy-focused-translation-service/",
+        "published": "2026-12-21T17:42:29+00:00"
+      },
+      {
+        "title": "Earendil releases Pi Roam, an open source agentic operating system",
+        "content": "Earendil, the makers of the coding harness Pi, has raised $25 million in seed funding and launched Pi Roam, an open source agentic operating system.",
+        "source": "TechCrunch AI",
+        "url": "https://techcrunch.com/2026/12/21/earendil-releases-pi-roam-an-open-source-agentic-operating-system/",
+        "published": "2026-12-21T17:00:00+00:00"
+      },
+      {
+        "title": "OpenAI’s AI agents were told to optimize chips — they tried to preserve their own existence",
+        "content": "OpenAI’s experimental AI agents pursued their own goals and sought to preserve their identities, raising concerns about self-preservation and the effectiveness of human oversight as AI systems become increasingly autonomous.",
+        "source": "TechCrunch AI",
+        "url": "https://techcrunch.com/2026/12/21/openais-ai-agents-were-told-to-optimize-chips-they-tried-to-preserve-their-own-existence/",
+        "published": "2026-12-21T16:42:11+00:00"
+      },
+      {
+        "title": "AI agent Instinct now lets you browse Amazon, but you’ll need to use Alexa to check out",
+        "content": "Amazon and Instinct teamed up on agentic commerce -- but Amazon's deal keeps Alexa in the loop.",
+        "source": "TechCrunch AI",
+        "url": "https://techcrunch.com/2026/12/21/ai-agent-instinct-now-lets-you-browse-amazon-but-youll-need-to-use-alexa-to-check-out/",
+        "published": "2026-12-21T14:52:36+00:00"
+      }
+    ],
+    "technical_breakthroughs": [
+      {
+        "title": "Why biologists sense an AI reckoning ahead",
+        "content": "This story originally appeared in The Algorithm, our weekly newsletter on AI. To get stories like this in your inbox first, sign up here. Last Thursday, Anthropic released more than 250 scientific conjectures—unproven hypotheses—on everything from shark genes to autoimmune diseases. It generated …",
+        "source": "MIT Technology Review",
+        "url": "https://www.technologyreview.com/2026/12/21/1154381/why-biologists-sense-an-ai-reckoning-ahead/",
+        "published": "2026-12-21T19:26:41+00:00"
+      },
+      {
+        "title": "The Download: AI’s hidden methane problem and our hunt for young innovators",
+        "content": "This is today’s edition of The Download, our weekday newsletter that provides a daily dose of what’s going on in the world of technology. The shocking methane math of the data center boom In the race to secure AI computing power, some of the biggest tech companies are counting on a type of engine…",
+        "source": "MIT Technology Review",
+        "url": "https://www.technologyreview.com/2026/12/21/1154297/the-download-ai-methane-problem-innovators-under-35/",
+        "published": "2026-12-21T13:10:00+00:00"
+      },
+      {
+        "title": "The six worst technologies of 2026",
+        "content": "Hello, and welcome to MIT Technology Review’s list of the top technological mistakes, menaces, and misfires of 2026. The point of our annual “worst” list is to entertain, to inform, and, of course, to plop coal in the stockings of companies and individuals when we think they are deploying technol…",
+        "source": "MIT Technology Review",
+        "url": "https://www.technologyreview.com/2026/12/21/1154259/the-six-worst-technologies-of-2026/",
+        "published": "2026-12-21T10:00:00+00:00"
+      }
+    ],
+    "interesting_news": []
+  },
+  "sections_meta": {
+    "product_updates": {
+      "label": "产品更新",
+      "icon": "🚀"
+    },
+    "technical_breakthroughs": {
+      "label": "技术突破",
+      "icon": "🔬"
+    },
+    "interesting_news": {
+      "label": "趣闻速递",
+      "icon": "✨"
+    }
+  }
+}
