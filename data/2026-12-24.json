@@ -1,0 +1,82 @@
+{
+  "date": "2026-12-24",
+  "generated_at": "2026-12-24T01:08:50.748502+00:00",
+  "article_count": 8,
+  "sections": {
+    "product_updates": [
+      {
+        "title": "Sam Altman proposes a new federal agency, says AI safety ‘requires the attention of the federal government’",
+        "content": "\"Models are now smarter than people in some important ways,\" Altman wrote in a post on X.",
+        "source": "TechCrunch AI",
+        "url": "https://techcrunch.com/2026/12/23/sam-altman-proposes-a-new-federal-agency-says-ai-safety-requires-the-attention-of-the-federal-government/",
+        "published": "2026-12-23T22:19:38+00:00"
+      },
+      {
+        "title": "Inside Anthropic, AI agents run the show and humans try to catch up",
+        "content": "Anthropic, the first publicly traded AI company, is operated by tens of thousands of agents while humans struggle to catch up, according to employees and two new reports from independent researchers embedded inside the frontier lab.",
+        "source": "TechCrunch AI",
+        "url": "https://techcrunch.com/2026/12/23/inside-anthropic-ai-agents-run-the-show-and-humans-try-to-catch-up/",
+        "published": "2026-12-23T18:51:10+00:00"
+      },
+      {
+        "title": "Cloudflare reports 3,000% jump in cyberattack response calls in December as AI hacking takes off",
+        "content": "AI-powered hacking tools are allowing attackers, including nation-states, to accelerate their campaigns and exploit overlooked security weaknesses.",
+        "source": "TechCrunch AI",
+        "url": "https://techcrunch.com/2026/12/23/cloudflare-reports-3000-jump-in-cyberattack-response-calls-in-december-as-ai-hacking-takes-off/",
+        "published": "2026-12-23T16:43:29+00:00"
+      }
+    ],
+    "technical_breakthroughs": [
+      {
+        "title": "The problem with crop-based jet fuel",
+        "content": "Jet fuel prices have basically doubled over the past year. Wouldn’t it be great if we could just … grow more fuel to power our planes? That’s the promise of some sustainable aviation fuels, or SAFs, which can be made from crops like corn and soybeans. But while these alternatives might seem eco-f…",
+        "source": "MIT Technology Review",
+        "url": "https://www.technologyreview.com/2026/12/23/1153980/crop-based-jet-fuel-saf/",
+        "published": "2026-12-23T17:00:00+00:00"
+      },
+      {
+        "title": "See the data behind our investigation of deaths at the border",
+        "content": "Our investigation into why people are dying where some of the country’s most advanced surveillance technology watches the US-Mexico border meant we worked with lots of data. Now, MIT Technology Review is making that data accessible for others to analyze and build upon. We believe this information…",
+        "source": "MIT Technology Review",
+        "url": "https://www.technologyreview.com/2026/12/23/1154595/see-the-data-behind-our-investigation-of-deaths-at-the-border/",
+        "published": "2026-12-23T17:00:00+00:00"
+      },
+      {
+        "title": "Federal surveillance video could reveal the truth about border deaths. But local investigators don’t see it.",
+        "content": "After his son’s death, Armando Ramírez received a call from the San Diego County Medical Examiner’s Office. The investigator on the phone walked Ramírez through the results of the autopsy. Ramírez knew his son Edson had crossed the US-Mexico border on foot in September 2022, that Border Patrol ag…",
+        "source": "MIT Technology Review",
+        "url": "https://www.technologyreview.com/2026/12/23/1154786/when-migrants-die-near-the-border-federal-surveillance-could-reveal-how-and-who-was-responsible-but-local-investigators-never-find-out/",
+        "published": "2026-12-23T17:00:00+00:00"
+      },
+      {
+        "title": "The Download: Science’s existential AI crisis and the right to know",
+        "content": "This is today’s edition of The Download, our weekday newsletter that provides a daily dose of what’s going on in the world of technology. How AI is creating an existential crisis in science AI has swept across science, logging discoveries and igniting worry among some researchers. Its progress an…",
+        "source": "MIT Technology Review",
+        "url": "https://www.technologyreview.com/2026/12/23/1154783/the-download-ai-existential-crisis-science-open-records/",
+        "published": "2026-12-23T13:10:00+00:00"
+      },
+      {
+        "title": "This astrophysicist’s techniques could reveal the very first stars",
+        "content": "Seiji Fujimoto arrived in Copenhagen in the middle of winter in 2019, just before the outbreak of the covid-19 pandemic. With only a few hours of sunlight a day, it was an unnerving transition from his home in Japan. “I was very scared,” he says. “I didn’t know anyone.” But it was here—as a postd…",
+        "source": "MIT Technology Review",
+        "url": "https://www.technologyreview.com/2026/12/23/1151461/seiji-fujimoto-astrophysicist-reveal-very-first-stars/",
+        "published": "2026-12-23T10:00:00+00:00"
+      }
+    ],
+    "interesting_news": []
+  },
+  "sections_meta": {
+    "product_updates": {
+      "label": "产品更新",
+      "icon": "🚀"
+    },
+    "technical_breakthroughs": {
+      "label": "技术突破",
+      "icon": "🔬"
+    },
+    "interesting_news": {
+      "label": "趣闻速递",
+      "icon": "✨"
+    }
+  }
+}
