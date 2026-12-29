@@ -1,0 +1,68 @@
+{
+  "date": "2026-12-29",
+  "generated_at": "2026-12-29T01:12:52.168286+00:00",
+  "article_count": 6,
+  "sections": {
+    "product_updates": [
+      {
+        "title": "AI’s gift to workers in 2027 could be more security holes to patch",
+        "content": "AI hasn't brought a job apocalypse yet, but it's squeezing junior programmers while creating construction work and, potentially, more demand for people to defend against cyber threats.",
+        "source": "TechCrunch AI",
+        "url": "https://techcrunch.com/2026/12/28/ais-gift-to-workers-in-2027-could-be-more-security-holes-to-patch/",
+        "published": "2026-12-28T22:30:28+00:00"
+      },
+      {
+        "title": "Can a word-guessing game keep AI under control?",
+        "content": "Perplexity offers a way to accurately measure the capabilities of frontier AI models — but it's not as simple as it sounds.",
+        "source": "TechCrunch AI",
+        "url": "https://techcrunch.com/2026/12/28/openai-thinks-perplexity-could-help-put-a-speed-limit-on-ai-researchers-see-some-blind-spots/",
+        "published": "2026-12-28T21:27:00+00:00"
+      },
+      {
+        "title": "When OpenAI ships your roadmap: 5 lessons for AI founders in 2027",
+        "content": "As OpenAI and Anthropic expand into new markets, a venture capitalist and two tech executives share five lessons for AI startup founders looking to stay competitive and succeed in 2027.",
+        "source": "TechCrunch AI",
+        "url": "https://techcrunch.com/2026/12/28/when-openai-ships-your-roadmap-5-lessons-for-ai-founders-in-2027/",
+        "published": "2026-12-28T20:33:01+00:00"
+      }
+    ],
+    "technical_breakthroughs": [
+      {
+        "title": "2026 was the year that AI changed security forever",
+        "content": "The good, the bad, and the hype of AI's role in today's security regimens.",
+        "source": "Ars Technica AI",
+        "url": "https://arstechnica.com/security/2026/12/2026-was-the-year-that-ai-changed-security-forever/",
+        "published": "2026-12-28T13:00:38+00:00"
+      },
+      {
+        "title": "This invisible light could make indoor air safer",
+        "content": "Hitching a ride on a microscopic respiratory particle, an influenza virus ventures from an infected person’s lungs. Before anyone else breathes it in, an air filter might capture it, ventilation might carry it outside, or—if new disease-zapping lamps catch on—a beam of invisible ultraviolet light…",
+        "source": "MIT Technology Review",
+        "url": "https://www.technologyreview.com/2026/12/28/1151713/far-uvc-invisible-light-makes-indoor-air-safer/",
+        "published": "2026-12-28T10:00:00+00:00"
+      },
+      {
+        "title": "What’s next in space for 2027",
+        "content": "In 2027 the world will mark 70 years since the dawn of the space age. It was in October 1957 that the Soviet Union launched Sputnik 1, the first human-made satellite. The USSR had dashed plans for a more sophisticated satellite in lieu of the simple, beachball-size Sputnik, which survived in Eart…",
+        "source": "MIT Technology Review",
+        "url": "https://www.technologyreview.com/2026/12/28/1154199/whats-next-in-space-for-2027/",
+        "published": "2026-12-28T10:00:00+00:00"
+      }
+    ],
+    "interesting_news": []
+  },
+  "sections_meta": {
+    "product_updates": {
+      "label": "产品更新",
+      "icon": "🚀"
+    },
+    "technical_breakthroughs": {
+      "label": "技术突破",
+      "icon": "🔬"
+    },
+    "interesting_news": {
+      "label": "趣闻速递",
+      "icon": "✨"
+    }
+  }
+}
