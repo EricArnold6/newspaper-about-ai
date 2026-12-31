@@ -1,0 +1,61 @@
+{
+  "date": "2026-12-31",
+  "generated_at": "2026-12-31T01:08:42.691824+00:00",
+  "article_count": 5,
+  "sections": {
+    "product_updates": [
+      {
+        "title": "How to get the AI pop-ups in your Google Docs to go away",
+        "content": "Here's what you need to do to get those pesky \"write with Gemini\" pop-ups to go away.",
+        "source": "TechCrunch AI",
+        "url": "https://techcrunch.com/2026/12/30/how-to-turn-off-ai-in-your-google-docs/",
+        "published": "2026-12-30T15:27:00+00:00"
+      },
+      {
+        "title": "Meta has been selling a sunny story about AI, but in private, its chief AI officer painted a different picture",
+        "content": "If you think anything is private anymore, ask Alexandr Wang how his day is going.",
+        "source": "TechCrunch AI",
+        "url": "https://techcrunch.com/2026/12/29/meta-has-been-selling-a-sunny-story-about-ai-but-in-private-its-chief-ai-officer-painted-a-different-picture/",
+        "published": "2026-12-30T00:02:26+00:00"
+      }
+    ],
+    "technical_breakthroughs": [
+      {
+        "title": "Job titles of the future: Neural implant trainer",
+        "content": "One morning in the summer of 2023, Nicholas Card sat down for the first of 84 training sessions with Casey Harrell, a climate activist whose speech was greatly impaired by amyotrophic lateral sclerosis (ALS). Days earlier, surgeons had implanted four microelectrode arrays in Harrell’s speech moto…",
+        "source": "MIT Technology Review",
+        "url": "https://www.technologyreview.com/2026/12/30/1151811/job-titles-nicholas-card-neural-implant-trainer/",
+        "published": "2026-12-30T10:00:00+00:00"
+      },
+      {
+        "title": "Here are the climate highs and lows of 2026",
+        "content": "Covering climate change in any given year requires making sense of a mishmash of advances and setbacks. We’re constantly bombarded with news of technological breakthroughs, market stumbles, policy progress, and worsening climate impacts. But 2026 was a particularly whiplash-inducing year. Renewab…",
+        "source": "MIT Technology Review",
+        "url": "https://www.technologyreview.com/2026/12/30/1153957/climate-good-news-bad-news-2026/",
+        "published": "2026-12-30T10:00:00+00:00"
+      },
+      {
+        "title": "Roundtables: Unveiling the 10 Breakthrough Technologies of 2027",
+        "content": "Tuesday, January 12, 2027 Each year, MIT Technology Review publishes an annual list of the top ten breakthrough technologies that will have the greatest impact on how we live and work in the future. Join editor in chief Mat Honan, executive editor Amy Nordrum, and senior editorial director Corinn…",
+        "source": "MIT Technology Review",
+        "url": "https://www.technologyreview.com/2026/12/30/1154540/roundtables-unveiling-the-10-breakthrough-technologies-of-2027/",
+        "published": "2026-12-30T10:00:00+00:00"
+      }
+    ],
+    "interesting_news": []
+  },
+  "sections_meta": {
+    "product_updates": {
+      "label": "产品更新",
+      "icon": "🚀"
+    },
+    "technical_breakthroughs": {
+      "label": "技术突破",
+      "icon": "🔬"
+    },
+    "interesting_news": {
+      "label": "趣闻速递",
+      "icon": "✨"
+    }
+  }
+}
