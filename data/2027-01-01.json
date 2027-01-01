@@ -1,0 +1,47 @@
+{
+  "date": "2027-01-01",
+  "generated_at": "2027-01-01T01:08:40.816791+00:00",
+  "article_count": 3,
+  "sections": {
+    "product_updates": [
+      {
+        "title": "AI is coming up with math that even experts find strange",
+        "content": "AI may be coming up with ideas of its own now, including a strange new kind of math.",
+        "source": "TechCrunch AI",
+        "url": "https://techcrunch.com/2026/12/31/ai-is-coming-up-with-math-that-even-experts-find-strange/",
+        "published": "2026-12-31T19:27:58+00:00"
+      },
+      {
+        "title": "The AI graveyard: a running list of projects and startups that didn’t make it",
+        "content": "From Apple's repeatedly delayed Siri AI to OpenAI's messy \"super app\" launch, here's a look at the AI projects that shut down or missed expectations.",
+        "source": "TechCrunch AI",
+        "url": "https://techcrunch.com/2026/12/31/the-ai-graveyard-a-running-list-of-projects-and-startups-that-didnt-make-it/",
+        "published": "2026-12-31T18:30:00+00:00"
+      }
+    ],
+    "technical_breakthroughs": [
+      {
+        "title": "How Copenhagen charts a path forward for clean shipping",
+        "content": "Denmark ranks among the top five countries in the Climate Change Performance Index, which tracks nations’ efforts to mitigate warming. But international transport—including shipping—is one of the Scandinavian nation’s largest industries, and it’s a notoriously dirty sector, accounting for 57% of …",
+        "source": "MIT Technology Review",
+        "url": "https://www.technologyreview.com/2026/12/31/1151823/dispatch-copenhagen-charts-path-clean-shipping/",
+        "published": "2026-12-31T10:00:00+00:00"
+      }
+    ],
+    "interesting_news": []
+  },
+  "sections_meta": {
+    "product_updates": {
+      "label": "产品更新",
+      "icon": "🚀"
+    },
+    "technical_breakthroughs": {
+      "label": "技术突破",
+      "icon": "🔬"
+    },
+    "interesting_news": {
+      "label": "趣闻速递",
+      "icon": "✨"
+    }
+  }
+}
